@@ -10,11 +10,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The headline itself. Seventeen years of "crypto is dead" obituaries,
-// and on the last day the truest believers are still treating a flatline
-// as a buying opportunity.
-const HEADLINE =
-  "Bitcoin Flatlines at $0; Faithful HODLers Line Up to Buy One Last Dip";
+// The headline, composed the way a broadsheet desk builds one: a flat
+// wire-service kicker first, then the human absurdity after the
+// semicolon. Seventeen years of "crypto is dead" obituaries, and on
+// the last day the truest believers still treat a flatline as a
+// buying opportunity — only this dip is the final one.
+const KICKER = "Bitcoin Flatlines at $0";
+const MAIN_CLAUSE = "Undaunted, HODLers Queue to Buy the Final Dip";
+const HEADLINE = `${KICKER}; ${MAIN_CLAUSE}`;
 
 // The grader sets MAKEFUN_OUTPUT_DIR; when it is missing (a local dry
 // run, say) fall back to the conventional /output mount.
